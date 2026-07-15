@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="contacto.css">
+</head>
+<body>
+    <div class="contenedor">
+        <nav aria-label="Navegación principal">
+            <a href="indes.html">Inicio</a>
+        </nav>
+        <section>
+            <h1>Contáctanos</h1>
+            <p>Si tienes alguna duda o consulta, completa el siguiente formulario.</p>
+
+            <form action="#" method="post">
+                <label for="nombre">Nombre Completo</label>
+                <input id="nombre" type="text" name="nombre" placeholder="Ingrese su nombre" required>
+
+                <label for="correo">Correo Electrónico</label>
+                <input id="correo" type="email" name="correo" placeholder="ejemplo@gmail.com" required>
+
+                <label for="telefono">Teléfono</label>
+                <input id="telefono" type="tel" name="telefono" placeholder="0000-0000">
+
+                <label for="asunto">Asunto</label>
+                <input id="asunto" type="text" name="asunto" placeholder="Asunto">
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escriba su mensaje..." required></textarea>
+
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+
+        <aside class="informacion">
+            <h2>Información de Contacto</h2>
+            <p>📍 Dirección: Sonsonate, El Salvador</p>
+            <p>📞 Teléfono: +503 7000-0000</p>
+            <p>📧 Correo: contacto@empresa.com</p>
+
+            <h3>Síguenos</h3>
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">WhatsApp</a>
+        </aside>
+    </div>
+</body>
+</html>
